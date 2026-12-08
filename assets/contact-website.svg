@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="28" viewBox="0 0 258 28" role="img" aria-label="Website">
+<defs><clipPath id="cp0"><rect x="0" y="0" width="258" height="28" rx="4"/></clipPath></defs>
+
+<g clip-path="url(#cp0)"><rect x="0" y="0" width="73" height="28" fill="#1E293B"/><rect x="73" y="0" width="185" height="28" fill="#F5B544"/></g>
+<text x="8" y="18.5" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" fill="#E8ECF4" textLength="55" lengthAdjust="spacing">WEBSITE</text>
+<g transform="translate(83,7) scale(0.5833333333333334)" fill="0B1220"><path d="m12 1.608 12 20.784H0Z"/></g>
+<text x="103" y="18.5" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" fill="0B1220" textLength="143" lengthAdjust="spacing">AQARCODE.VERCEL.APP</text>
+</svg>

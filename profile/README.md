@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/terminal.svg" width="880" alt="AqarCode terminal session" />
+</p>
+
+<p align="center">
   <a href="https://aqarcode.vercel.app/en"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-website.svg" height="28" alt="Website: aqarcode.vercel.app" /></a>
   <a href="https://www.linkedin.com/company/aqarcode"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-linkedin.svg" height="28" alt="LinkedIn: AqarCode" /></a>
 </p>
@@ -30,43 +34,71 @@
 <p align="center"><sub><strong>الواجهات · Frontend</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-frontend.svg" height="28" alt="Frontend: TypeScript, React, Next.js, Vue, Angular, TanStack, Tailwind CSS" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-typescript.svg" height="28" alt="TypeScript" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-react.svg" height="28" alt="React" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-nextdotjs.svg" height="28" alt="Next.js" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-vuedotjs.svg" height="28" alt="Vue" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-angular.svg" height="28" alt="Angular" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-tanstack.svg" height="28" alt="TanStack" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-tailwindcss.svg" height="28" alt="Tailwind CSS" />
 </p>
 
 <p align="center"><sub><strong>الخلفية · Backend</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-backend.svg" height="28" alt="Backend: NestJS, Express, ASP.NET" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-nestjs.svg" height="28" alt="NestJS" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-express.svg" height="28" alt="Express" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-dotnet.svg" height="28" alt="ASP.NET" />
 </p>
 
 <p align="center"><sub><strong>قواعد البيانات · Databases</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-databases.svg" height="28" alt="Databases: PostgreSQL, Supabase, SQL Server, MongoDB, NoSQL, Redis, Elasticsearch" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-postgresql.svg" height="28" alt="PostgreSQL" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-supabase.svg" height="28" alt="Supabase" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-microsoftsqlserver.svg" height="28" alt="SQL Server" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-mongodb.svg" height="28" alt="MongoDB" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-nosql.svg" height="28" alt="NoSQL" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-redis.svg" height="28" alt="Redis" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-elasticsearch.svg" height="28" alt="Elasticsearch" />
 </p>
 
 <p align="center"><sub><strong>الاختبار · Testing</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-testing.svg" height="28" alt="Testing: Jest, Vitest, Playwright, Cypress, Postman" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-jest.svg" height="28" alt="Jest" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-vitest.svg" height="28" alt="Vitest" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-playwright.svg" height="28" alt="Playwright" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-cypress.svg" height="28" alt="Cypress" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-postman.svg" height="28" alt="Postman" />
 </p>
 
 <p align="center"><sub><strong>التكامل والنشر · CI/CD</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-cicd.svg" height="28" alt="CI/CD: GitHub Actions, Docker, Linux, Nginx" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-githubactions.svg" height="28" alt="GitHub Actions" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-docker.svg" height="28" alt="Docker" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-linux.svg" height="28" alt="Linux" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-nginx.svg" height="28" alt="Nginx" />
 </p>
 
 <p align="center"><sub><strong>السحابة · Cloud</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-cloud.svg" height="28" alt="Cloud: AWS, Vercel, Cloudflare" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-amazonaws.svg" height="28" alt="AWS" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-vercel.svg" height="28" alt="Vercel" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-cloudflare.svg" height="28" alt="Cloudflare" />
 </p>
 
 <p align="center"><sub><strong>أدوات الفريق · Team Tools</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-tools.svg" height="28" alt="Team tools: Figma, Slack, Sentry, Grafana, Notion, Jira" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-figma.svg" height="28" alt="Figma" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-slack.svg" height="28" alt="Slack" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-sentry.svg" height="28" alt="Sentry" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-grafana.svg" height="28" alt="Grafana" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-notion.svg" height="28" alt="Notion" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/icon-jira.svg" height="28" alt="Jira" />
 </p>
 
 ---

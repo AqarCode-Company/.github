@@ -15,17 +15,14 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/terminal.svg" width="880" alt="AqarCode terminal session" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/terminal.svg?v=2" width="880" alt="AqarCode terminal session" />
 </p>
 
 <p align="center">
-  <a href="https://aqarcode.vercel.app/en"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-website.svg" height="28" alt="Website: aqarcode.vercel.app" /></a>
-  <a href="https://www.linkedin.com/company/aqarcode"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-linkedin.svg" height="28" alt="LinkedIn: AqarCode" /></a>
-</p>
-
-<p align="center">
-  <a href="https://wa.me/201026296173"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-whatsapp.svg" height="28" alt="WhatsApp: +201026296173" /></a>
-  <a href="mailto:aqarcodecompany@gmail.com"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-email.svg" height="28" alt="Email: aqarcodecompany@gmail.com" /></a>
+  <a href="https://aqarcode.vercel.app/en"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/pill-website.svg" height="28" alt="Website: aqarcode.vercel.app" /></a>
+  <a href="https://www.linkedin.com/company/aqarcode"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/pill-linkedin.svg" height="28" alt="LinkedIn: AqarCode" /></a>
+  <a href="https://wa.me/201026296173"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/pill-whatsapp.svg" height="28" alt="WhatsApp: +201026296173" /></a>
+  <a href="mailto:aqarcodecompany@gmail.com"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/pill-email.svg" height="28" alt="Email: aqarcodecompany@gmail.com" /></a>
 </p>
 
 ---

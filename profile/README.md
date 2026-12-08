@@ -17,6 +17,10 @@
 <p align="center">
   <a href="https://aqarcode.vercel.app/en"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-website.svg" height="28" alt="Website: aqarcode.vercel.app" /></a>
   <a href="https://www.linkedin.com/company/aqarcode"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-linkedin.svg" height="28" alt="LinkedIn: AqarCode" /></a>
+</p>
+
+<p align="center">
+  <a href="https://wa.me/201026296173"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-whatsapp.svg" height="28" alt="WhatsApp: +201026296173" /></a>
   <a href="mailto:aqarcodecompany@gmail.com"><img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/contact-email.svg" height="28" alt="Email: aqarcodecompany@gmail.com" /></a>
 </p>
 

@@ -5,8 +5,8 @@
 <h1 align="center">AqarCode</h1>
 
 <p align="center">
-  <strong>منصات حجز فنادق · لوحات تحكم · تطبيقات ويب</strong><br />
-  Hotel booking platforms · Dashboards · Web apps
+  <strong>منصات حجز فنادق وسفر · منصات عقارية وبيع وحدات · لوحات تحكم وتطبيقات ويب</strong><br />
+  Hotel and travel booking platforms · Real-estate and unit-sales platforms · Dashboards and web apps
 </p>
 
 <p align="center">

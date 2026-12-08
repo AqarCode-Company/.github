@@ -29,7 +29,7 @@
 <h3 align="center">التقنيات · Tech Stack</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-board.svg" width="860" alt="AqarCode tech stack: Frontend, Backend, Databases, Testing, CI/CD, Cloud, Team Tools" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-board.svg?v=2" width="860" alt="AqarCode tech stack: Frontend, Backend, Databases, Testing, CI/CD, Cloud, Team Tools" />
 </p>
 
 ---

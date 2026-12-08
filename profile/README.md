@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/terminal.svg?v=3" width="880" alt="AqarCode terminal session" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/terminal.svg?v=4" width="880" alt="AqarCode terminal session" />
 </p>
 
 <p align="center">

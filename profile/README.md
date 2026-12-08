@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <sub>لعملاء في السعودية ومصر</sub><br />
-  <sub>For clients in Saudi Arabia and Egypt</sub>
+  <sub>لعملاء في السعودية ومصر وسوريا والإمارات</sub><br />
+  <sub>For clients in Saudi Arabia, Egypt, Syria and the UAE</sub>
 </p>
 
 <p align="center">
@@ -21,7 +21,6 @@
 </p>
 
 ---
-
 <h3 align="center">التقنيات · Tech Stack</h3>
 
 <p align="center"><sub><strong>الواجهات · Frontend</strong></sub></p>
@@ -42,14 +41,31 @@
   <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-databases.svg" height="28" alt="Databases: PostgreSQL, Supabase, SQL Server, MongoDB, NoSQL, Redis, Elasticsearch" />
 </p>
 
-<p align="center"><sub><strong>DevOps والأدوات · DevOps & Tooling</strong></sub></p>
+<p align="center"><sub><strong>الاختبار · Testing</strong></sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/stack-devops.svg" height="28" alt="DevOps and tooling: Docker, Vercel, Notion, Jira" />
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-testing.svg" height="28" alt="Testing: Jest, Vitest, Playwright, Cypress, Postman" />
+</p>
+
+<p align="center"><sub><strong>التكامل والنشر · CI/CD</strong></sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-cicd.svg" height="28" alt="CI/CD: GitHub Actions, Docker, Linux, Nginx" />
+</p>
+
+<p align="center"><sub><strong>السحابة · Cloud</strong></sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-cloud.svg" height="28" alt="Cloud: AWS, Vercel, Cloudflare" />
+</p>
+
+<p align="center"><sub><strong>أدوات الفريق · Team Tools</strong></sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AqarCode-Company/.github/main/assets/team-tools.svg" height="28" alt="Team tools: Figma, Slack, Sentry, Grafana, Notion, Jira" />
 </p>
 
 ---
-
 <p align="center">
   <sub>© AqarCode · <a href="https://aqarcode.vercel.app/en">aqarcode.vercel.app</a></sub>
 </p>

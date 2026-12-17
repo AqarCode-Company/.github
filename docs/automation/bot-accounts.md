@@ -7,7 +7,7 @@ must keep their emails verified or their work shows up as unlinked grey avatars.
 | Account | Display name | Author email used in commits | Role |
 | --- | --- | --- | --- |
 | `instinct-bot` | Instinct Agent | `zpuy82@mail.instinct.com` | Organisation owner, automation and CI |
-| `aqarcode` | AqarCode | `companyrealestate780@gmail.com` | Organisation owner, deploy credentials |
+| `aqarcode` | AqarCode Bot | `aqarcodecompany@gmail.com` | Organisation owner, deploy credentials |
 
 ## What makes a commit count as a contribution
 
@@ -18,6 +18,12 @@ must keep their emails verified or their work shows up as unlinked grey avatars.
 - Third-party review bots (CodeRabbit, CodeAnt AI) appear as contributors only once they
   author a commit that lands on the default branch. A review comment, or a
   `Co-authored-by:` trailer on someone else's commit, is not enough.
+
+## Historical author addresses
+
+`aqarcode` committed as `companyrealestate780@gmail.com` until December 2026. That address must stay
+attached to the account as a verified secondary email, or every commit already authored under it
+turns into an unlinked grey avatar.
 
 ## Known unlinked author emails
 
